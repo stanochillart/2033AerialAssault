@@ -30,11 +30,11 @@ A ak sa dostaneš až na koniec, čaká tam niečo oveľa väčšie.
 
 ### Aerial Assault 1.0
 
-**[STIAHNUŤ AERIAL ASSAULT 1.0 — APK](releases/Aerial-Assault-1.0-release-signed.apk)**
+**[STIAHNUŤ AERIAL ASSAULT 1.0 — APK](https://github.com/stanochillart/2033AerialAssault-Releases/raw/refs/heads/main/releases/2033AerialAssaultV1.0.apk)**
 
 **Android 7.0+ · podpísané APK**
 
-Aerial Assault je distribuovaný priamo ako APK.
+Aerial Assault je distribuovan�� priamo ako APK.
 
 Momentálne nejde o hru distribuovanú cez Google Play.
 
@@ -157,7 +157,7 @@ S každou ďalšou misiou bude potrebné zvládnuť viac nepriateľov a viac pro
 * bombardéry a pozemné jednotky,
 * vylepšovanie výzbroje,
 * tri misie,
-* postupne rastúcu náročnosť,
+* postupne rastúcú náročnosť,
 * súboje s bossmi,
 * automatické ukladanie progresu.
 
