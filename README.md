@@ -4,7 +4,7 @@
 
 ### Last pilot. Last line.
 
-**[Download](releases/2033AerialAssault-1.0.apk)** · Android 7.0+ · no account
+**[Download](https://github.com/stanochillart/2033AerialAssault/releases/download/v1.0/2033AerialAssault-1.0.apk)** · Android 7.0+ · no account
 
 ---
 
@@ -32,6 +32,6 @@ This is not a simulator. You do not need the rules. Take off.
 
 ---
 
-**[Download 2033 Aerial Assault](releases/2033AerialAssault-1.0.apk)**
+**[Download 2033 Aerial Assault](https://github.com/stanochillart/2033AerialAssault/releases/download/v1.0/2033AerialAssault-1.0.apk)**
 
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
