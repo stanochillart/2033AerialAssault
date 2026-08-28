@@ -1,4 +1,4 @@
-**English** · [Slovenčina](README.sk.md)
+**English** · [Slovenčina](https://stanochillart.github.io/2033AerialAssault/sk/)
 
 # 2033 Aerial Assault
 
