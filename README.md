@@ -34,4 +34,6 @@ This is not a simulator. You do not need the rules. Take off.
 
 **[Download 2033 Aerial Assault](https://github.com/stanochillart/2033AerialAssault/releases/download/v1.0/2033AerialAssault-1.0.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

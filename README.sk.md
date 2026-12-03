@@ -34,4 +34,6 @@ Nie je to simulátor. Nemusíš študovať pravidlá. Vzlietni.
 
 **[Stiahnuť 2033 Aerial Assault](https://github.com/stanochillart/2033AerialAssault/releases/download/v1.0/2033AerialAssault-1.0.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
